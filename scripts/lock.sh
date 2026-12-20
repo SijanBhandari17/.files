@@ -18,10 +18,10 @@ INSIDE_WRONG_COLOR="d23c3d"  # Red (wrong password)
 RING_VER_COLOR="ffffff"      # White (verifying ring)
 RING_WRONG_COLOR="ffffff"    # White (wrong password ring)
 
-i3lock -n -i /home/heisenberg/Pictures/mahabharata_lock.png \
+i3lock -n -i "$HOME/scripts/img/lan_lock.png" \
   --inside-color=$INSIDE_COLOR --ring-color=$RING_COLOR --line-uses-inside \
   --keyhl-color=$KEYHL_COLOR --bshl-color=$BSHL_COLOR --separator-color=$SEPARATOR_COLOR \
   --insidever-color=$INSIDE_VER_COLOR --insidewrong-color=$INSIDE_WRONG_COLOR \
   --ringver-color=$RING_VER_COLOR --ringwrong-color=$RING_WRONG_COLOR --ind-pos="x+86:y+1003" \
-  --radius=15 --verif-text="" --wrong-text=""
+  --radius=15 --verif-text="" --noinput-text="N" --verif-color=$INSIDE_COLOR
 
