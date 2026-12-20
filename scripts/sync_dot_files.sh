@@ -1,5 +1,5 @@
-cp -r ~/.config/i3       ~/dotfiles/
-cp -r ~/.config/nvim     ~/dotfiles/
-cp -r ~/.config/polybar  ~/dotfiles/
-cp -r ~/.config/rofi     ~/dotfiles/
-
+#!/usr/bin/env bash
+cd ~/dotfiles || exit 1
+git add -A
+git commit -m "${1:-update dotfiles}"
+git push
