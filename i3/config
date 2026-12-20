@@ -246,6 +246,8 @@ bindsym $mod+Shift+f exec firefox
 
 bindsym $mod+n workspace $ws5
 
+bindsym $mod+o exec --no-startup-id ~/.local/bin/rofi-open
+
 bindsym $mod+Shift+v exec --no-startup-id rofi -modi "clipboard:greenclip print" -show clipboard -run-command '{cmd}' -theme ~/.config/rofi/launchers/type-1/style-13.rasi
 
 exec --no-startup-id /home/heisenberg/scripts/changeWallpapers.sh

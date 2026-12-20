@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+dir="$HOME/.config/rofi/launchers/type-1"
+theme='style-10'
+
+dirs=(
+  "$HOME/Documents/Personal"
+  "$HOME/Documents/Books"
+  "$HOME/Documents/7th Sem"
+  "$HOME/Downloads/"
+)
+
+file=$(fd . "${dirs[@]}" --type f -e pdf -e epub -e docx -e djvu \
+  | sed "s|^$HOME/||" \
+  | rofi -dmenu -i -p "open" -theme "${dir}/${theme}.rasi")
+
+[ -n "$file" ] && xdg-open "$HOME/$file"
